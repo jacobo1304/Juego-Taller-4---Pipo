@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/!InicioSesion.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Categorias.unity
+    guid: 4d7724ced24c3134984a7ee5f56ee1cf
+  - enabled: 1
+    path: Assets/Scenes/SceneAnimales.unity
+    guid: 44beb5a6e9857ee41b7405e2d2c7d627
+  - enabled: 1
+    path: Assets/Scenes/SceneAventura.unity
+    guid: 91f62ed5fbd4adf4da59e1282bf34d4b
+  - enabled: 1
+    path: Assets/Scenes/SceneFantasia.unity
+    guid: 07f98a39c09d1cd4bb85e46c5619fcd1
+  - enabled: 1
+    path: Assets/Scenes/SceneMisterio.unity
+    guid: 8f12d25a76acdb549b05ec4f3e92e028
+  - enabled: 0
+    path: Assets/Scenes/LibrosEscenas/secretosSapo.unity
+    guid: 132199b8d404a0942b0086dd48e63f6c
+  - enabled: 1
+    path: Assets/Scenes/LibrosEscenas/Animales/CriaturasJungla/ChocoEncuentraUnaMama.unity
+    guid: bfb215998e99c3c40ba63949c2b1c4bb
+  - enabled: 1
+    path: Assets/Scenes/LibrosEscenas/Aventura/Cielo/pequenaNube.unity
+    guid: 124822ca51383944a98a63e1da485f2e
+  - enabled: 1
+    path: Assets/Scenes/LibrosEscenas/Misterio/elefanteCamina.unity
+    guid: a0aa668173e4dcb469334525d213440d
+  - enabled: 1
+    path: Assets/Scenes/LibrosEscenas/Fantasia/princesaPedo.unity
+    guid: e7390f4e2c4d61549ac636c1316d9974
+  - enabled: 1
+    path: Assets/Scenes/LibrosEscenas/Aventura/Cielo/cubreLunas.unity
+    guid: 7bd901e2eb5cea34e9889c85a3634156
+  - enabled: 1
+    path: Assets/Scenes/LibrosEscenas/Aventura/Cielo/habiaNube.unity
+    guid: 4a855795084917544b94e186a6614ac3
+  m_configObjects: {}
